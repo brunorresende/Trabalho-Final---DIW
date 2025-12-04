@@ -1,0 +1,82 @@
+{
+  "carros": [
+    {
+      "id": "1",
+      "titulo": "Mustang 67",
+      "descricao": "Símbolo de potência e liberdade, o Mustang 1967 une design agressivo e motor robusto.",
+      "categoria": "Muscle Cars",
+      "imagem": "assets/img/mustang.jpeg",
+      "conteudo": "O Ford Mustang 1967 é um dos modelos mais marcantes da história do automóvel. Com linhas mais largas e agressivas que seus antecessores, trouxe um visual robusto e imponente, mantendo o clássico capô alongado e a traseira curta.<br>Oferecia diversas opções de motorização, do seis cilindros até o poderoso V8 390 Big Block, que fez do carro um símbolo de desempenho e estilo. Sua fama cresceu ainda mais após o filme Bullitt (1968), onde estrelou uma das perseguições mais lendárias do cinema.<br> Até hoje, o Mustang 67 é um ícone da cultura automotiva, admirado por colecionadores e apaixonados por carros clássicos em todo o mundo.",
+      "destaque": true,
+      "favorito": false
+    },
+    {
+      "id": "2",
+      "titulo": "Mercedes 300 SL",
+      "descricao": "Com suas icônicas portas “asa de gaivota”.",
+      "categoria": "Europeus",
+      "imagem": "assets/img/mercedes.jpeg",
+      "conteudo": "A Mercedes-Benz 300 SL é um dos automóveis mais lendários já produzidos. Lançada em 1954, ficou marcada pelas famosas portas “asa de gaivota” e pelo design elegante que transmitia inovação e esportividade. Seu estilo sofisticado rapidamente a colocou entre os carros mais desejados da época.<br> Além do visual, o 300 SL foi pioneiro ao trazer a injeção direta de combustível, tecnologia inédita em veículos de produção naquele período. Isso lhe garantia desempenho superior, com velocidade final acima de 240 km/h, tornando-o o carro de rua mais rápido do mundo em seu lançamento.<br> Até hoje, o modelo é visto como um símbolo de exclusividade e engenharia avançada. Colecionadores e entusiastas consideram o 300 SL não apenas um automóvel, mas uma verdadeira obra de arte sobre rodas, que ajudou a consolidar a Mercedes-Benz como referência mundial em luxo e inovação.",
+      "destaque": true,
+      "favorito": false
+    },
+    {
+      "id": "3",
+      "titulo": "Corvette C1",
+      "descricao": "Primeira geração do Corvette.",
+      "categoria": "Muscle Cars",
+      "imagem": "assets/img/corvette.jpeg",
+      "conteudo": "O Corvette C1 foi o primeiro esportivo genuinamente americano, lançado em 1953. Com linhas inspiradas nos roadsters europeus e carroceria em fibra de vidro, trouxe um design ousado e diferente de tudo que havia no mercado dos Estados Unidos na época. Seu visual chamativo conquistou o público imediatamente.<br> Nos primeiros anos, o Corvette contava com motores de seis cilindros, mas rapidamente evoluiu para os potentes V8, que transformaram o modelo em um verdadeiro símbolo de performance. A combinação de estilo marcante com força mecânica ajudou a firmar a identidade do Corvette como carro esportivo de prestígio.<br> O C1 pavimentou o caminho para todas as gerações seguintes e permanece como um clássico adorado por colecionadores. É lembrado como o carro que deu início à tradição do Corvette e como um marco da indústria automotiva americana.",
+      "destaque": true,
+      "favorito": false
+    },
+    {
+      "id": "4",
+      "titulo": "Porsche 964",
+      "descricao": "Clássico que combina o estilo atemporal.",
+      "categoria": "Europeus",
+      "imagem": "assets/img/porsche 964.jpg",
+      "conteudo": "O Porsche 964 representou uma revolução dentro da linha 911. Produzido entre 1989 e 1994, manteve a silhueta tradicional e atemporal do modelo, mas trouxe diversas inovações técnicas que o transformaram em um carro moderno para a época. Entre elas, estavam a tração integral no Carrera 4 e o aerofólio retrátil.<br> Seu motor boxer de seis cilindros, arrefecido a ar, entregava desempenho confiável e emocionante, mantendo viva a essência esportiva da Porsche. A dirigibilidade refinada e a tecnologia embarcada tornaram o 964 um carro à frente de seu tempo, equilibrando tradição e evolução.<br> Hoje, o 964 é considerado um clássico moderno, desejado por colecionadores e entusiastas. Ele ocupa uma posição especial na história da Porsche por ser o elo entre a era clássica dos 911 e a fase de modernização que viria nas décadas seguintes.",
+      "destaque": false,
+      "favorito": false
+    },
+    {
+      "id": "5",
+      "titulo": "Mercedes 170S",
+      "descricao": "Simboliza elegância e conforto.",
+      "categoria": "Europeus",
+      "imagem": "assets/img/170s.jpg",
+      "conteudo": "Após a Segunda Guerra Mundial, a Mercedes-Benz encontrou no 170 S um símbolo de renascimento. Produzido entre 1949 e 1955, ele foi um dos primeiros veículos de luxo do pós-guerra, oferecendo elegância, conforto e um design conservador, mas sofisticado.<br> O carro se destacava pelo espaço interno e pela qualidade de acabamento, características que reforçavam a tradição da marca em entregar veículos de prestígio. Seu motor robusto, aliado a soluções mecânicas confiáveis, o tornaram um automóvel admirado por clientes que buscavam status sem abrir mão da durabilidade.<br> O 170 S ajudou a restabelecer a imagem da Mercedes-Benz no mercado internacional. Até hoje, é lembrado como um clássico que simboliza a retomada da marca e a reconstrução da indústria automotiva alemã no pós-guerra.",
+      "destaque": false,
+      "favorito": false
+    },
+    {
+      "id": "6",
+      "titulo": "Aston Martin 1962",
+      "descricao": "Sinônimo de luxo britânico.",
+      "categoria": "Europeus",
+      "imagem": "assets/img/aston martin.jpg",
+      "conteudo": "O Aston Martin DB4 GT Zagato de 1962 é um dos carros britânicos mais raros e exclusivos da história. Criado a partir do DB4 GT e redesenhado pela famosa carrozzeria italiana Zagato, ele combinava elegância artesanal com uma aerodinâmica refinada, resultando em um visual impressionante.<br> Debaixo do capô, o DB4 GT Zagato escondia um poderoso motor de seis cilindros em linha, que entregava velocidade e emoção ao volante. Era um carro pensado tanto para as pistas quanto para as ruas, equilibrando desempenho esportivo e sofisticação britânica.<br> Com produção extremamente limitada, tornou-se um dos modelos mais cobiçados entre colecionadores. Hoje, é considerado uma joia automotiva que representa a união perfeita entre potência, design e exclusividade.",
+      "destaque": false,
+      "favorito": false
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true 
+    },
+    {
+      "id": "2",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false
+    }
+  ]
+}
